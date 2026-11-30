@@ -26,6 +26,12 @@
     "lbl:bbox":"18.73193,47.22952,18.77193,47.26952",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8024075785463: \"05c07f6e-de86-4531-95c6-245e41a0d062\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3055950
+        "gn:id":3055950,
+        "ovtr:id":"05c07f6e-de86-4531-95c6-245e41a0d062"
     },
     "wof:country":"HU",
     "wof:geomhash":"299efc0869875d5b7ea8058e07cd125e",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343978115,
-    "wof:lastmodified":1566649452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Annatanya",
     "wof:parent_id":85684879,
     "wof:placetype":"locality",

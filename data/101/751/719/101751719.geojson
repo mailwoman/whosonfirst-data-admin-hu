@@ -15,6 +15,12 @@
     "lbl:longitude":20.377592,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101751719 name=Szarvask\u0151 language=und privateuse=variant: \"Szarvask\u0151 is a separate village 10 km north of Eger with its own record 1125911291, so the row sends that village's name to Eger.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mps:latitude":47.897133,
     "mps:longitude":20.377592,
     "mz:hierarchy_label":1,
@@ -271,9 +277,6 @@
     "name:ukr_x_variant":[
         "\u0415\u0491\u0435\u0440"
     ],
-    "name:und_x_variant":[
-        "Szarvask\u0151"
-    ],
     "name:urd_x_preferred":[
         "\u0627\u06cc\u06af\u0631"
     ],
@@ -473,7 +476,7 @@
     "wof:lang":[
         "hun"
     ],
-    "wof:lastmodified":1690930886,
+    "wof:lastmodified":1796066469,
     "wof:name":"Eger",
     "wof:parent_id":85684909,
     "wof:placetype":"locality",

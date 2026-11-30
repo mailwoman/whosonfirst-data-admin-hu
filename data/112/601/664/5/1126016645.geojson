@@ -16,6 +16,12 @@
     "lbl:longitude":18.63045,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8101658604350: \"346ade6a-cb4d-4679-bb56-eed0ed4be7bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,6 +58,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":55847843,
+        "ovtr:id":"346ade6a-cb4d-4679-bb56-eed0ed4be7bc",
         "qs_pg:id":249018
     },
     "wof:country":"HU",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1126016645,
-    "wof:lastmodified":1566650487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Szentg\u00e1l Sz\u00f4l\u00f4hegy",
     "wof:parent_id":85684841,
     "wof:placetype":"locality",

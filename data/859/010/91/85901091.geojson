@@ -15,6 +15,16 @@
     "lbl:latitude":47.501725,
     "lbl:longitude":19.070723,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85901091 name=Budapest District language=eng privateuse=variant: \"'Budapest District' (eng variant) and 'Qu\u1eadn' (Vietnamese for district) are generic descriptions, not names of Erzs\u00e9betv\u00e1ros.\"",
+            "property":"name:eng_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=85901091 name=Qu\u1eadn language=vie privateuse=variant: \"'Budapest District' (eng variant) and 'Qu\u1eadn' (Vietnamese for district) are generic descriptions, not names of Erzs\u00e9betv\u00e1ros.\"",
+            "property":"name:vie_x_variant"
+        }
+    ],
     "mps:latitude":47.521766,
     "mps:longitude":19.119804,
     "mz:hierarchy_label":1,
@@ -48,9 +58,6 @@
     ],
     "name:eng_x_preferred":[
         "Erzs\u00e9betv\u00e1ros"
-    ],
-    "name:eng_x_variant":[
-        "Budapest District"
     ],
     "name:epo_x_preferred":[
         "Erzs\u00e9betv\u00e1ros"
@@ -105,9 +112,6 @@
     ],
     "name:vie_x_preferred":[
         "Qu\u1eadn VII"
-    ],
-    "name:vie_x_variant":[
-        "Qu\u1eadn"
     ],
     "name:zho_x_preferred":[
         "\u4f0a\u4e3d\u838e\u767d\u57ce"
@@ -175,7 +179,7 @@
     "wof:lang":[
         "hun"
     ],
-    "wof:lastmodified":1690930634,
+    "wof:lastmodified":1796066469,
     "wof:name":"Erzs\u00e9betv\u00e1ros",
     "wof:parent_id":101751703,
     "wof:placetype":"neighbourhood",

@@ -15,6 +15,12 @@
     "lbl:latitude":47.509063,
     "lbl:longitude":19.016822,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=85901063 name=Pest language=arg privateuse=preferred: \"The arg preferred names row for Buda is Pest, which is the opposite bank of the Danube (85901241).\"",
+            "property":"name:arg_x_preferred"
+        }
+    ],
     "mps:latitude":47.509637,
     "mps:longitude":19.01736,
     "mz:hierarchy_label":1,
@@ -32,9 +38,6 @@
     ],
     "name:ara_x_preferred":[
         "\u0628\u0648\u062f\u0627"
-    ],
-    "name:arg_x_preferred":[
-        "Pest"
     ],
     "name:arz_x_preferred":[
         "\u0628\u0648\u062f\u0627"
@@ -282,7 +285,7 @@
     "wof:lang":[
         "hun"
     ],
-    "wof:lastmodified":1690930635,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buda",
     "wof:parent_id":101751703,
     "wof:placetype":"neighbourhood",
