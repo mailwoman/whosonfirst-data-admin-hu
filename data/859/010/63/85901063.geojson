@@ -12,8 +12,8 @@
     "gn:latitude":47.5,
     "gn:longitude":19.03333,
     "iso:country":"HU",
-    "lbl:latitude":47.509063,
-    "lbl:longitude":19.016822,
+    "lbl:latitude":47.495695,
+    "lbl:longitude":19.01294,
     "lbl:max_zoom":18.0,
     "mailwoman:sources":[
         {
@@ -250,7 +250,7 @@
     "src:geom_alt":[
         "quattroshapes_pg"
     ],
-    "src:lbl_centroid":"whosonfirst",
+    "src:lbl_centroid":"mz",
     "wof:belongsto":[
         102191581,
         85633237,
